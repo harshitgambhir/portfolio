@@ -16,12 +16,17 @@ export default function Home() {
       whileInView="visible"
       className="py-[5vh] w-11/12 text-sm md:w-10/12 xl:w-[45%] mx-auto flex flex-col gap-6"
     >
-      <motion.div transition={transition} variants={variants} className="flex flex-col gap-2">
+      <motion.div
+        transition={transition}
+        variants={variants}
+        className="flex flex-col gap-2"
+      >
         <div className="flex flex-col md:flex-row items-center my-1 justify-start gap-6">
           <div className="flex gap-6 flex-wrap items-center justify-center md:justify-start w-full">
             <h1 className="text-xl font-semibold">Hi, I'm Harshit Gambhir</h1>
-            <div className="flex items-center flex-1 gap-6 justify-end">
+            <div className="flex items-center flex-1 gap-6 md:justify-end justify-center mb-4 md:mb-0">
               <Link
+                target="_blank"
                 href="https://www.linkedin.com/in/harshit-gambhir-b16a04280/"
                 className="flex items-center gap-2 hover:scale-110 transition-all"
               >
@@ -38,6 +43,7 @@ export default function Home() {
                 </svg>
               </Link>
               <Link
+                target="_blank"
                 href="https://github.com/harshitgambhir"
                 className="flex items-center gap-2 hover:scale-110 transition-all"
               >
@@ -54,6 +60,7 @@ export default function Home() {
                 </svg>
               </Link>
               <Link
+                target="_blank"
                 href="https://x.com/HarshitGambhir2"
                 className="flex items-center gap-2 hover:scale-110 transition-all"
               >
@@ -102,7 +109,7 @@ export default function Home() {
         <div className="flex flex-col gap-2">
           <ul className="flex list-disc ml-4 flex-col gap-2">
             <li className="text-neutral-500">
-              I'm a frontend engineer from India.
+              I'm a frontend developer from India.
             </li>
             <li className="text-neutral-500">
               Worked with few companies,{" "}
@@ -115,7 +122,7 @@ export default function Home() {
               </Link>
             </li>
             <li className="text-neutral-500">
-              write blogs about software development on{" "}
+              Write blogs about software development on{" "}
               <Link
                 target="_blank"
                 className="underline text-white hover:text-yellow-200 transition-all"
@@ -133,7 +140,7 @@ export default function Home() {
       <motion.div transition={transition} variants={variants}>
         <ol className="flex list-decimal flex-col gap-3">
           <div className="flex flex-col items-start md:flex-row md:items-center justify-between">
-            <h3 className="text-lg font-semibold">Work</h3>
+            <h3 className="text-lg font-semibold">Projects</h3>
           </div>
           <li className="flex flex-col w-full md:flex-row items-center gap-2">
             <div className="hidden md:flex items-center flex-1 gap-2">
@@ -160,7 +167,7 @@ export default function Home() {
               </Link>
             </div>
             <p className="block md:hidden w-full text-neutral-500 text-left">
-              women's health platform.
+              Women's health platform.
             </p>
           </li>
           <li className="flex flex-col w-full md:flex-row items-center gap-2">
@@ -174,7 +181,7 @@ export default function Home() {
                 FreshMVP
               </Link>
               <p className="text-neutral-500 text-left">
-                mvp development agency.
+                website for mvp development agency.
               </p>
             </div>
             <div className="flex md:hidden items-center w-full gap-2">
@@ -188,7 +195,7 @@ export default function Home() {
               </Link>
             </div>
             <p className="block md:hidden w-full text-neutral-500 text-left">
-              mvp development agency.
+              Website for mvp development agency.
             </p>
           </li>
           <li className="flex flex-col w-full md:flex-row items-center gap-2">
@@ -202,7 +209,7 @@ export default function Home() {
                 ProdiosLabs
               </Link>
               <p className="text-neutral-500 text-left">
-                software develpoment agency.
+                website for software develpoment agency.
               </p>
             </div>
             <div className="flex md:hidden items-center w-full gap-2">
@@ -216,7 +223,7 @@ export default function Home() {
               </Link>
             </div>
             <p className="block md:hidden w-full text-neutral-500 text-left">
-              software develpoment agency.
+              Website for software develpoment agency.
             </p>
           </li>
           <li className="flex flex-col w-full md:flex-row items-center gap-2">
@@ -244,7 +251,7 @@ export default function Home() {
               </Link>
             </div>
             <p className="block md:hidden w-full text-neutral-500 text-left">
-              modern HRMS built to save time.
+              Modern HRMS built to save time.
             </p>
           </li>
           <li className="flex flex-col w-full md:flex-row items-center gap-2">
@@ -272,7 +279,7 @@ export default function Home() {
               </Link>
             </div>
             <p className="block md:hidden w-full text-neutral-500 text-left">
-              largest fabric procurement startup in India.
+              Largest fabric procurement startup in India.
             </p>
           </li>
         </ol>
