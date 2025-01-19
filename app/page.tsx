@@ -172,34 +172,6 @@ export default function Home() {
           </li>
           <li className="flex flex-col w-full md:flex-row items-center gap-2">
             <div className="hidden md:flex items-center flex-1 gap-2">
-              <p className="">2.</p>
-              <Link
-                target="_blank"
-                className="underline hover:text-yellow-200 transition-all"
-                href="https://freshmvp.com/"
-              >
-                FreshMVP
-              </Link>
-              <p className="text-neutral-500 text-left">
-                website for mvp development agency.
-              </p>
-            </div>
-            <div className="flex md:hidden items-center w-full gap-2">
-              <p className="">2.</p>
-              <Link
-                target="_blank"
-                className="underline hover:text-yellow-200 transition-all"
-                href="https://freshmvp.com/"
-              >
-                FreshMVP
-              </Link>
-            </div>
-            <p className="block md:hidden w-full text-neutral-500 text-left">
-              Website for mvp development agency.
-            </p>
-          </li>
-          <li className="flex flex-col w-full md:flex-row items-center gap-2">
-            <div className="hidden md:flex items-center flex-1 gap-2">
               <p className="">3.</p>
               <Link
                 target="_blank"
@@ -280,6 +252,62 @@ export default function Home() {
             </div>
             <p className="block md:hidden w-full text-neutral-500 text-left">
               Largest fabric procurement startup in India.
+            </p>
+          </li>
+          <li className="flex flex-col w-full md:flex-row items-center gap-2">
+            <div className="hidden md:flex items-center flex-1 gap-2">
+              <p className="">6.</p>
+              <Link
+                target="_blank"
+                className="underline hover:text-yellow-200 transition-all"
+                href="https://techjobshub.org/"
+              >
+                Job Board
+              </Link>
+              <p className="text-neutral-500 text-left">
+                job directory website - TechJobsHub
+              </p>
+            </div>
+            <div className="flex md:hidden items-center w-full gap-2">
+              <p className="">6.</p>
+              <Link
+                target="_blank"
+                className="underline hover:text-yellow-200 transition-all"
+                href="https://techjobshub.org/"
+              >
+                Job Board
+              </Link>
+            </div>
+            <p className="block md:hidden w-full text-neutral-500 text-left">
+              Job directory website - TechJobsHub
+            </p>
+          </li>
+          <li className="flex flex-col w-full md:flex-row items-center gap-2">
+            <div className="hidden md:flex items-center flex-1 gap-2">
+              <p className="">7.</p>
+              <Link
+                target="_blank"
+                className="underline hover:text-yellow-200 transition-all"
+                href="https://freshmvp.com/"
+              >
+                FreshMVP
+              </Link>
+              <p className="text-neutral-500 text-left">
+                website for mvp development agency.
+              </p>
+            </div>
+            <div className="flex md:hidden items-center w-full gap-2">
+              <p className="">7.</p>
+              <Link
+                target="_blank"
+                className="underline hover:text-yellow-200 transition-all"
+                href="https://freshmvp.com/"
+              >
+                FreshMVP
+              </Link>
+            </div>
+            <p className="block md:hidden w-full text-neutral-500 text-left">
+              Website for mvp development agency.
             </p>
           </li>
         </ol>
